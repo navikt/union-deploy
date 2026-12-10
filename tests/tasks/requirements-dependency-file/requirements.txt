@@ -1,2 +1,2 @@
-flyte==2.13.1
-kubernetes==37.0.2
+flyte==2.15.1
+kubernetes==37.0.3
