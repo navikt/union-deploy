@@ -265,7 +265,7 @@ pytest-task = [
 ]
 
 [package.metadata]
-requires-dist = [{ name = "flyte", specifier = ">=2.13.6" }]
+requires-dist = [{ name = "flyte", specifier = ">=2.17.2" }]
 
 [package.metadata.requires-dev]
 numpy-task = [{ name = "numpy", specifier = ">=2.5.5" }]
@@ -282,7 +282,7 @@ wheels = [
 
 [[package]]
 name = "flyte"
-version = "2.13.6"
+version = "2.17.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aiofiles" },
@@ -309,12 +309,12 @@ dependencies = [
     { name = "toml" },
 ]
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/ed/41/96e6a697ed4fe2ef206c460a4bedfe2beaa106f4777925fd2e7e9513c8a4/flyte-2.13.6-py3-none-any.whl", hash = "sha256:53de3ca8e8e0135fc84acde28cecc46f3a3307b1e9b243e767e327de5af8f1a6", size = 1301712, upload-time = "2026-11-17T19:01:29.227Z" },
+    { url = "https://files.pythonhosted.org/packages/0b/57/997d71c060a72de137a3985edc97e8d595babf26fd7c206b8ef4c7d406f6/flyte-2.17.2-py3-none-any.whl", hash = "sha256:f6d3aa8c9afd74c2ac33e24f1bdf7311a10c7058660ee46c13b757b707e6330b", size = 1321794, upload-time = "2026-12-14T02:42:15.093Z" },
 ]
 
 [[package]]
 name = "flyteidl2"
-version = "2.0.55"
+version = "2.0.59"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "googleapis-common-protos" },
@@ -323,7 +323,7 @@ dependencies = [
     { name = "protovalidate" },
 ]
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/36/50/8e672e37f8e46de3a3678bb8eb53b3bd2035a5ea8d85142c492cd5e9f94e/flyteidl2-2.0.55-py3-none-any.whl", hash = "sha256:d687d7a394ecb0f1a4ead18bc014216b49f807defdf1db11153e3962658cc276", size = 392218, upload-time = "2026-11-13T01:04:56.227Z" },
+    { url = "https://files.pythonhosted.org/packages/23/8e/eb044efa6f1d84f96a79fdfc5cfc7f06002f0ff6ed77b255ddfd3d7bbf66/flyteidl2-2.0.59-py3-none-any.whl", hash = "sha256:4bf6830380c8f8b2abc50ed77d7515200641f578a6a84bc17dd26409e3d7923c", size = 399586, upload-time = "2026-12-08T21:08:48.962Z" },
 ]
 
 [[package]]
